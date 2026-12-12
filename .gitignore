@@ -1,0 +1,7 @@
+﻿adaptateur/
+modele_fusionne/
+checkpoints/
+sortie/
+__pycache__/
+.venv/
+.ipynb_checkpoints/

@@ -19,14 +19,13 @@ uniquement avec un objet JSON : `{"categorie": ..., "priorite": ..., "bloquant":
 4. Fusion de l'adaptateur dans le modèle de base et vérification du modèle fusionné.
 
 ## Résultats sur val.jsonl (7 exemples)
-
 | Métrique | Modèle de base | Fine-tuné (LoRA) | Fusionné |
 |---|---|---|---|
-| JSON valide | ... | ... | ... |
-| Catégorie correcte | ... | ... | ... |
-| Priorité correcte | ... | ... | ... |
-| Bloquant correct | ... | ... | ... |
-| Correspondance exacte | ... | ... | ... |
+| JSON valide | 57 % | 100 % | à compléter (section 16) |
+| Catégorie correcte | 0 % | 57 % | à compléter (section 16) |
+| Priorité correcte | 0 % | 43 % | à compléter (section 16) |
+| Bloquant correct | 43 % | 86 % | à compléter (section 16) |
+| Correspondance exacte | 0 % | 29 % | à compléter (section 16) |
 
 ![Courbe de loss](courbe_loss.png)
 
